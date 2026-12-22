@@ -1,16 +1,48 @@
-## Hi there 👋
+Hi, I’m Fathima Shamael 👋
 
-<!--
-**fathimashamael/fathimashamael** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I’m a Computer Science Engineering student passionate about technology, programming, and exploring innovative solutions through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on strengthening my programming fundamentals, improving problem-solving skills, and building projects while exploring the world of software development and Artificial Intelligence.
+
+⸻
+
+About Me
+
+* 🎓 First-year Computer Science Engineering student.
+* 💻 Exploring programming and software development.
+* 🌱 Continuously learning and developing new skills.
+* 🤖 Interested in Artificial Intelligence and Machine Learning.
+* 🎯 Focused on building practical projects and gaining experience.
+
+Technical Interests
+
+* Artificial Intelligence & Machine Learning
+* Software Development
+* Data Science
+* Problem Solving
+
+Languages & Tools
+
+* Python
+* C Programming
+* Git
+* GitHub
+
+Current Focus
+
+* Strengthening programming fundamentals.
+* Learning Git and version control.
+* Building beginner-friendly projects.
+* Exploring new technologies.
+
+⸻
+
+Connect With Me
+
+* GitHub: @fathimashamael
+
+⸻
+
+Learning continuously. Building thoughtfully. Growing consistently.
